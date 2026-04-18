@@ -19,8 +19,8 @@ As regras do jogo são as mesmas do jokenpô clássico:
 
 ## FLUXO DO JOGO
 
-### Menu Inicial
-Ao iniciar o jogo, é exibido o menu principal apresentando os modos de jogo.
+### Menu e escolha do modo
+Ao iniciar o jogo, é exibido o menu principal apresentando os modos de jogo junto com a solicitação para o usuário escolher uma opção.
 
 ![Menu](menu.png)
 
