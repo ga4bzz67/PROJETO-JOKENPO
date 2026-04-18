@@ -25,3 +25,7 @@ Ao iniciar o jogo, é exibido o menu principal apresentando os modos de jogo jun
 ![Menu](menu.png)
 
 ---
+### Seleção dos nomes
+Caso o usuário escolha o modo Player VS Player, os jogadores podem escolher seus nomes.
+
+![Nickname](nickpvp.png)
