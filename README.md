@@ -20,4 +20,4 @@ As regras do jogo são as mesmas do jokenpô clássico:
 ## FLUXO DO JOGO
 
 Ao iniciar o jogo, é exibido o menu principal apresentando os modos de jogo e um texto pedindo para o usuário selecionar um modo de jogo
-![Menu](imgs/menu.png)
+![Menu](menu.png)
