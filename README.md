@@ -22,10 +22,10 @@ As regras do jogo são as mesmas do jokenpô clássico:
 ### Menu e escolha do modo
 Ao iniciar o jogo, é exibido o menu principal apresentando os modos de jogo junto com a solicitação para o usuário escolher uma opção.
 
-![Menu](menu.png)
+![Menu](prints/menu.png)
 
 ---
 ### Seleção dos nomes
 Caso o usuário escolha o modo Player VS Player, os jogadores podem escolher seus nomes.
 
-![Nickname](nickpvp.png)
+![Nickname](prints/nickpvp.png)
