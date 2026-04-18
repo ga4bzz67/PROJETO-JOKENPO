@@ -75,7 +75,7 @@ Se o usuário escolhe continuar, o sistema cria uma nova rodada e segue normalme
 ![ContinuarouSair](prints/continuarsair.png)
 
 ---
-## Integrantes da Equipe
+## INTEGRANTES DA EQUIPE
 - Gabriel Leonel
 - Gabriel Bachmann
 
