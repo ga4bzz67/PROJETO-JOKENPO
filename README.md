@@ -1,1 +1,22 @@
 # PROJETO JOKENPÔ
+
+Projeto desenvolvido para a disciplina de Raciocínio Algorítmico com o objetivo de criar um Jokenpô utilizando python.
+
+## MODOS DE JOGO
+
+O jogo tem diferentes modos de jogo, sendo eles:
+- Player VS Player
+- Player VS Computador
+- Computador VS Computados
+
+## REGRAS DO JOGO
+
+As regras do jogo são as mesmas do jokenpô clássico:
+- Pedra vence tesoura
+- Tesoura vence papel
+- Papel vence pedra
+- Se ambos escolherem o mesmo, empate
+
+## FLUXO DO JOGO
+
+Ao iniciar o jogo, é exibido o menu principal apresentando os modos de jogo e um texto pedindo para o usuário selecionar um modo de jogo
