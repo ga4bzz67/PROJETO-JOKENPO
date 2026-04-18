@@ -69,6 +69,7 @@ Por fim, caso o usuário escolha o modo CPU vs CPU, não é necessário definir 
 Após cada rodada, o sistema solicita ao usuário entre:
 - Continuar
 - Sair
+
 Se o usuário escolhe continuar, o sistema cria uma nova rodada e segue normalmente o fluxo do jogo conforme o modo de jogo que já estava. Caso o usuário informe que quer sair, o sistema informa que jogo acabou, mostra o placar final e exibe um agradecimento com os créditos do jogo.
 
 ![ContinuarouSair](prints/continuarsair.png)
